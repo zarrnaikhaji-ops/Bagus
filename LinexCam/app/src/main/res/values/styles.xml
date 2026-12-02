@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.LinexCam" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:statusBarColor">@android:color/black</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="colorPrimary">#B8D8FF</item>
+        <item name="colorPrimaryVariant">#648DB8</item>
+        <item name="colorSecondary">#B8D8FF</item>
+    </style>
+</resources>
